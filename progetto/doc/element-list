@@ -1,0 +1,12 @@
+controller
+controller.listeners
+model
+model.collisions
+model.entities
+model.scenario
+view
+view.buttons
+view.decorators
+view.leaderboard
+view.panels
+view.supplementaries

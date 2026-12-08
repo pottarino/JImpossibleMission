@@ -1,0 +1,4 @@
+game/win.wav
+"Medieval: Victory Theme" by RandomMind
+https://opengameart.org/content/medieval-victory-theme
+License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
